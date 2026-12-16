@@ -99,8 +99,9 @@ $expectedTag = "cn-v$version"
 if ([string]::IsNullOrWhiteSpace($ReleaseTag)) {
     $ReleaseTag = $expectedTag
 }
-if ($ReleaseTag -cne $expectedTag) {
-    throw "Release tag must match the packaged version: $expectedTag"
+$tagPattern = '^' + [regex]::Escape($expectedTag) + '(-[a-z0-9-]+)?$'
+if ($ReleaseTag -cnotmatch $tagPattern) {
+    throw "Release tag must match the packaged version: $expectedTag (or $expectedTag-<suffix>)"
 }
 
 # The framework references are supplied by Dalamud. This binary-only package
