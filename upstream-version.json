@@ -1,12 +1,12 @@
 {
   "InternalName": "MortalMJPlugin",
-  "AssemblyVersion": "1.0.0.29",
+  "AssemblyVersion": "1.0.0.48",
   "DalamudApiLevel": 15,
   "UpstreamRepository": "ChanceRain0108/DalamudPlugins",
-  "UpstreamCommit": "57be3ad68fdb0a00877cc106bada1a6686028b44",
+  "UpstreamCommit": "543c7a20e8719dfffd33830803aff1e81ae395fd",
   "UpstreamManifestPath": "pluginmaster.json",
-  "UpstreamManifestBlobSha": "2df2ad66a36fb89f983d393b71104ba1534dc5a2",
-  "OriginalAssemblySha256": "6d1983cf66f486ab1c0ec9d734a4fb3e04c50424334b4c5c1f7d695313606ec3",
-  "VerifiedAt": "2026-11-16",
+  "UpstreamManifestBlobSha": "32cc77f8cbeb76ea32d8cf6d04c15634c9db6867",
+  "OriginalAssemblySha256": "73e5bfc2a6c0cc4bad1838f3dcc68cf7cccbb7ea93f8632384ff8abd98dc0d17",
+  "VerifiedAt": "2026-12-16",
   "VersionPolicy": "修复版必须与上游基础版本完全一致，不单独增加主版本、次版本、修订号或内部版本号。仅在确认上游发布新版本后更新此依据。"
 }
