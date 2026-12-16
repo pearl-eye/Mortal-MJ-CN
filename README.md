@@ -2,7 +2,7 @@
 
 ## 简介
 
-Mortal MJ 的国服兼容维护版本，当前基础版本为 **1.0.0.48**。基于 [ChanceRain0108/DalamudPlugins](https://github.com/ChanceRain0108/DalamudPlugins) 版本，由 pearl-eye 维护。
+Mortal MJ 的国服兼容维护版本，当前基础版本为 **1.0.0.48**。基于 [ChanceRain0108/DalamudPlugins](https://github.com/ChanceRain0108/DalamudPlugins) 版本，由 pearleye 维护。
 
 ## 安装方式
 

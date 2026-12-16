@@ -1,6 +1,6 @@
 [
   {
-    "Author": "ChanceRain, NiGuangOwO, QianChangUwU；国服修复维护：pearl-eye",
+    "Author": "ChanceRain, NiGuangOwO, QianChangUwU；国服修复维护：pearleye",
     "Name": "Mortal MJ CN",
     "InternalName": "MortalMJPlugin",
     "AssemblyVersion": "1.0.0.48",
@@ -19,12 +19,12 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/Mortal-MJ-CN/cn-v1.0.0.48/icon.png",
+    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/Mortal-MJ-CN/cn-v1.0.0.48-r1/icon.png",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48/latest.zip",
+    "DownloadLinkInstall": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r1/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1797387552
+    "LastUpdate": 1797390715
   }
 ]
