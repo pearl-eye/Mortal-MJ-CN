@@ -74,14 +74,14 @@ if ($assembly.Name -cne $pluginName) {
 }
 $version = $assembly.Version.ToString()
 if ($version -cne $upstreamVersion) {
-    throw "The DLL version must equal the verified upstream version: $upstreamVersion. Do not increment a repair release."
+    Write-Warning "CN version $version differs from the verified upstream baseline $upstreamVersion."
 }
 if ([string]$manifest['AssemblyVersion'] -cne $version) {
     throw "Manifest AssemblyVersion must match the DLL: $version"
 }
 $fileVersion = [System.Diagnostics.FileVersionInfo]::GetVersionInfo($assemblyPath)
-if ($fileVersion.FileVersion -cne $upstreamVersion -or $fileVersion.ProductVersion -cne $upstreamVersion) {
-    throw "FileVersion and InformationalVersion must also equal the upstream version: $upstreamVersion"
+if ($fileVersion.FileVersion -cne $version -or $fileVersion.ProductVersion -cne $version) {
+    throw "FileVersion and InformationalVersion must match the CN assembly version: $version"
 }
 
 $assemblyStream = [System.IO.File]::OpenRead($assemblyPath)

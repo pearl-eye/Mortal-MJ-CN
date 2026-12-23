@@ -8,5 +8,5 @@
   "UpstreamManifestBlobSha": "32cc77f8cbeb76ea32d8cf6d04c15634c9db6867",
   "OriginalAssemblySha256": "73e5bfc2a6c0cc4bad1838f3dcc68cf7cccbb7ea93f8632384ff8abd98dc0d17",
   "VerifiedAt": "2026-12-16",
-  "VersionPolicy": "修复版必须与上游基础版本完全一致，不单独增加主版本、次版本、修订号或内部版本号。仅在确认上游发布新版本后更新此依据。"
+  "VersionPolicy": "此处记录已核验的上游基础版本。国服可独立升版，清单、DLL 和依赖文件须使用一致的国服版本。仅在更换上游基础版本时更新此依据。"
 }
