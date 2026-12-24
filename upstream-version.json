@@ -1,12 +1,12 @@
 {
   "InternalName": "MortalMJPlugin",
-  "AssemblyVersion": "1.0.0.48",
+  "AssemblyVersion": "1.0.0.74",
   "DalamudApiLevel": 15,
   "UpstreamRepository": "ChanceRain0108/DalamudPlugins",
-  "UpstreamCommit": "543c7a20e8719dfffd33830803aff1e81ae395fd",
+  "UpstreamCommit": "77ba81158bba4f430ee1bef2a1472274fcbd2ad9",
   "UpstreamManifestPath": "pluginmaster.json",
-  "UpstreamManifestBlobSha": "32cc77f8cbeb76ea32d8cf6d04c15634c9db6867",
-  "OriginalAssemblySha256": "73e5bfc2a6c0cc4bad1838f3dcc68cf7cccbb7ea93f8632384ff8abd98dc0d17",
-  "VerifiedAt": "2026-12-16",
+  "UpstreamManifestBlobSha": "9781d6b5a7d5783d09bbe860a84c92fc1309b38c",
+  "OriginalAssemblySha256": "16d5e50536f6865a89299a901e2331b5cc3fe2442860f6d93dc153042b058f5e",
+  "VerifiedAt": "2026-12-24",
   "VersionPolicy": "此处记录已核验的上游基础版本。国服可独立升版，清单、DLL 和依赖文件须使用一致的国服版本。仅在更换上游基础版本时更新此依据。"
 }
